@@ -1,17 +1,8 @@
-import axios from 'axios';
-
 export type Transaction = {
   id: number;
   description: string;
   amount: number;
 };
-
-const apiClient = axios.create({
-  baseURL: 'https://api.example.com',
-  headers: {
-    'Content-Type': 'application/json',
-  },
-});
 
 export const fetchTransactions = async (): Promise<Transaction[]> => {
   // Dados mockados para evitar dependência de uma API externa

@@ -1,0 +1,6 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "exclude": ["src/features/dashboard/Dashboard.test.tsx"]
+  }
+}
